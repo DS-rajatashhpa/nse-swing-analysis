@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data_cache/*.csv
+swing_analysis_output/*
+!swing_analysis_output/.gitkeep
+
+# Real position data -- never commit this, it's personal financial info.
+current_holdings.csv
